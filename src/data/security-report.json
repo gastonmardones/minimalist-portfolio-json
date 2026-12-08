@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T00:37:49.684Z",
-  "commit": "efe09d6",
-  "runUrl": "https://github.com/gastonmardones/minimalist-portfolio-json/actions/runs/46546562398",
+  "generatedAt": "2026-12-08T00:58:08.694Z",
+  "commit": "b0abe43",
+  "runUrl": "https://github.com/gastonmardones/minimalist-portfolio-json/actions/runs/47958238388",
   "checks": {
     "secrets": {
       "status": "fail",
@@ -58,7 +58,7 @@
       "status": "warn",
       "tool": "Lighthouse",
       "summary": {
-        "performance": 75,
+        "performance": 74,
         "accessibility": 100,
         "bestPractices": 96,
         "seo": 100
